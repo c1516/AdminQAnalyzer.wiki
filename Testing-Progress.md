@@ -1,3 +1,4 @@
+* 01.25.2016 > issue #2- StackOverFlow still persist
 * 01.24.2016 > issue #3 fixed
 * 01.24.2016 > issue #3 with coping file routine, not printing end of line chars
 * 01.22.2016 > developer fixed issue #1 with NPE, although Stack Overflow issue # 2 needs to be investigated
