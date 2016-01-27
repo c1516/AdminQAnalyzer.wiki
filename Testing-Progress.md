@@ -1,3 +1,5 @@
+* 01.26.2016 > starting data validation
+* 01.26.2016 > issue #2- fixed
 * 01.25.2016 > issue #2- StackOverFlow still persist
 * 01.24.2016 > issue #3 fixed
 * 01.24.2016 > issue #3 with coping file routine, not printing end of line chars
