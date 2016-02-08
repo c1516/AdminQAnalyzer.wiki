@@ -1,3 +1,5 @@
+* 02.07.2016 > Started validating GUI elements, logged several issues to the spreadsheet
+* 02.07.2016 > data mapping complete... reviwing diffrences
 * 01.28.2016 > Op Code data validation - Pass / Struct Data Validation - Fail
 * 01.26.2016 > starting data validation
 * 01.26.2016 > issue #2- fixed
